@@ -7,3 +7,9 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Eirik Tuvike
   * Rio Schults
 
+### Käesolev etapp - I etapp
+
+### I etapp - 4 punkti
+
+  * Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) - 1p
+  * Prototüüp (tähtajaline, 1. etapp) - 3p
