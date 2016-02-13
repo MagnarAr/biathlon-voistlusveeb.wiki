@@ -8,4 +8,4 @@
 
 [Klubi info](http://i.imgur.com/dTV8mZt.jpg)
 
-[Isikute lisamine andmebaasi(ainult adminitele)](http://i.imgur.com/JtsedcY.jpg)
+[Osalejate lisamine andmebaasi(ainult adminitele)](http://i.imgur.com/JtsedcY.jpg)
