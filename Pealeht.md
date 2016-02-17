@@ -14,4 +14,4 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
 ### I etapp - 4 punkti
 
   * 1.10. - Rakenduse koodirepositooriumi üles seadmine (tähtajaline, 1. etapp) - 1p
-  * 2.10. -Prototüüp (tähtajaline, 1. etapp) - 3p
+  * 2.10. - Prototüüp (tähtajaline, 1. etapp) - 3p
