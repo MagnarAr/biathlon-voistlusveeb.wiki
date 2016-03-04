@@ -1,7 +1,7 @@
 Tere tulemast biathlon-voistlusveeb wiki lehele!
 
-[Veebilehe prototüüp](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Proto%C3%BC%C3%BCp)
-[Dokumentatsioon](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Dokumentatsioon)
+* [Veebilehe prototüüp](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Proto%C3%BC%C3%BCp)
+* [Dokumentatsioon](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Dokumentatsioon)
 
 ### Liikmed:
   * Magnar Aruoja
