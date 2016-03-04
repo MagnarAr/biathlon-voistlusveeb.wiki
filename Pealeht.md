@@ -23,4 +23,4 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Jooksvalt korrektne rakendus - 14.5 p
   * 1.4. - Javascriptiga lehe muutmine - 1.4 p
   * 3.5. - Testkeskkond - 6 p
-  * 3.6. - Projektiplaan - 6p 
+  * 3.6. - [Projektiplaan](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/biathlon-voistlusveebi-pp.pdf) - 6p 
