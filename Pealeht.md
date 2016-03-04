@@ -17,7 +17,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.10. - Prototüüp (tähtajaline, 1. etapp) - 3p
   * + Boonus - 1.5 p
 
-### II etapp - 27.9 p
+### II etapp - 27.9 p (oodatav tulemus)
 
   * Jooksvalt korrektne rakendus - 14.5 p
   * 1.4. - Javascriptiga lehe muutmine - 1.4 p
