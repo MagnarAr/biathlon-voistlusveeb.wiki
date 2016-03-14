@@ -8,9 +8,9 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Eirik Tuvike
   * Rio Schults
 
-### Punkte kokku: 5.5 p + II etapi tulemus (selgub veel)
+### Punkte kokku: 28,6 p
 
-### Käesolev etapp - II etapp
+### Käesolev etapp - III etapp
 
 ### I etapp - 5.5 punkti
 
@@ -18,7 +18,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.10. - Prototüüp (tähtajaline, 1. etapp) - 3p
   * + Boonus - 1.5 p
 
-### II etapp - 27.9 p (oodatav tulemus)
+### II etapp - 23.1 p (-4.8p vähem oodatust)
 
   * Jooksvalt korrektne rakendus - 14.5 p
   * 1.4. - Javascriptiga lehe muutmine - 1.4 p
