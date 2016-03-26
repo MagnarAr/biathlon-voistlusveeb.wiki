@@ -28,13 +28,13 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
 
 ### III etapp - hetkel käsil (oodatav tulemus - 34.9 p)
 
-    * Jooksvalt korrektne rakendus - 14.5 p
-    * 1.1. - Andmete salvestamine andmebaasi - 1.2 p
-    * 1.2. - Andmebaasi andmete esitamine - 1.2 p
-    * 1.3. - Agregeeritud andmete esitamine - 1.2 p
-    * 1.5. - Leheosade hilisem laadimine - 1.2 p 
-    * 1.6. - Interaktiivne abiinfo - 1.2 p
-    * 2.1. - Data Push - 3.6 p
-    * 2.4. - AJAX - 3.6 p 
-    * 2.5. - Veebilehel sisu esitamine kaardil - 3.6 p
-    * 2.7. - XML põhiste keelte kooskasutus - 3.6 p
+  * Jooksvalt korrektne rakendus - 14.5 p
+  * 1.1. - Andmete salvestamine andmebaasi - 1.2 p
+  * 1.2. - Andmebaasi andmete esitamine - 1.2 p
+  * 1.3. - Agregeeritud andmete esitamine - 1.2 p
+  * 1.5. - Leheosade hilisem laadimine - 1.2 p 
+  * 1.6. - Interaktiivne abiinfo - 1.2 p
+  * 2.1. - Data Push - 3.6 p
+  * 2.4. - AJAX - 3.6 p 
+  * 2.5. - Veebilehel sisu esitamine kaardil - 3.6 p
+  * 2.7. - XML põhiste keelte kooskasutus - 3.6 p
