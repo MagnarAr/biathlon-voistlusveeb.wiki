@@ -24,3 +24,9 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 > Andmebaasi andmeid esitatakse mitmel moel, küll aga hinnatav funktsionaalsus, koos JOIN-iga, on loodud võistluste tulemuste kuvamisel. Seda saab vaadata, kui valida "Võistlused" ning vaadata mingisuguse konkreetse võistluse tulemusi. Päring tehakse andmebaasi vastavate gruppide tulemuste jaoks ning iga grupi tulemuste jaoks kasutatakse SQL protseduuri:
 
 > GetGroupResults(group_id) {SELECT * FROM Result INNER JOIN Race ON ( Race.id = Result.raceid AND Race.id = group_id )} 
+
+* **1.3. - Agregeeritud andmete esitamine**
+
+> Andmete agreteeritud esitust kasutatakse "Võistluste" lehel, lehekülje ülaosas, kui kuvatakse võistluste koguarv. Selle jaoks kasutatakse SQL protseduuri: GetRaceCount(){SELECT COUNT(DISTINCT name) as amount FROM Race}
+
+> Eeldus on, et meil on igal eraldi võistlusel eri pealkiri (ainult ühevõistluse raames peetud eri vanuseklasside võistlustel on sama nimi, mis on ka loogiline).
