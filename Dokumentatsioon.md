@@ -9,5 +9,12 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 
 > Andmeid saab salvestada andmebaasi kahel leheküljel: "Lisa võistlus" ja "Lisa/muuda tulemusi". Mõlemal juhul on eelduseks, et kõik vormi väljad on täidetud. Selleks kasutatakse vastavalt SQL protseduure: 
 
-> AddNewRace(n, dat, a, t, d){INSERT INTO Race (name, date, agegroup, type, distance) VALUES (n, dat, a, t, d)} ja AddNewResultEntry(raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end){INSERT INTO Result (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end)
-VALUES (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end)}
+> AddNewRace(n, dat, a, t, d){
+
+>INSERT INTO Race (name, date, agegroup, type, distance) VALUES (n, dat, a, t, d)} 
+
+>ja 
+
+>AddNewResultEntry(raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end){
+
+>INSERT INTO Result (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end) VALUES (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end)}
