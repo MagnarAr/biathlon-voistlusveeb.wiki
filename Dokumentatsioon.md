@@ -39,6 +39,10 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 
 > Interaktiivne abiinfo on loodud "Lisa võistlus" ja "Lisa/muuda tulemusi" lehel. Erinevate lahtrite täitmiseks on lahtrite päiste juures küsimärgid, millel hiirt hoides ilmub täpsustav tekst.
 
+* **2.1. - Data Push**
+
+> "Data push" töötab meil igal lehel ja teavitab kasutajat (alert aknaga), kui vahepeal on rakendusse sisestatud uus võistlus. Javascripti faili "populateData.js"is on vastav funktsioon selle jaoks.
+
 * **2.4. - AJAX**
 
 > Tegelikult kasutatakse AJAXit hetkel juba kahes kohas, kuid toome välja neist ühe, mida võiks hinnata, siin. Kui kasutaja soovib lisada tulemusi eelnevalt loodud võistlusele, navigeerib ta lehele "Lisa/muuda tulemusi" ning valib võistluse, millele sobib tulemusi lisada. Järgnevalt toimub päring andmebaasi ning kuvatakse vastava võistluse vanuseklassid järgmises lahtris, millest siis sisestaja valib, millisele vanuseklassile tahab ta tulemusi juurde lisada. Ajax kasutab omakorda SQL protseduuri (tegelikult on need kõik päringud vaadatavad phpMyAdmini kaudu, seega ei hakka siin eraldi välja tooma). Tagastatakse JSON formaadis array.
