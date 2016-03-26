@@ -18,3 +18,9 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 >AddNewResultEntry(raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end){
 
 >INSERT INTO Result (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end) VALUES (raceid, place, bib, firstname, lastname, club, prone1, prone2, standing1, standing2, total, start, end)}
+
+* **1.2. - Andmebaasi andmete esitamine**
+
+> Andmebaasi andmeid esitatakse mitmel moel, küll aga hinnatav funktsionaalsus, koos JOIN-iga, on loodud võistluste tulemuste kuvamisel. Seda saab vaadata, kui valida "Võistlused" ning vaadata mingisuguse konkreetse võistluse tulemusi. Päring tehakse andmebaasi vastavate gruppide tulemuste jaoks ning iga grupi tulemuste jaoks kasutatakse SQL protseduuri:
+
+> GetGroupResults(group_id) {SELECT * FROM Result INNER JOIN Race ON ( Race.id = Result.raceid AND Race.id = group_id )} 
