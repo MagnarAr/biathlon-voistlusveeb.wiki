@@ -30,3 +30,24 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 > Andmete agreteeritud esitust kasutatakse "Võistluste" lehel, lehekülje ülaosas, kui kuvatakse võistluste koguarv. Selle jaoks kasutatakse SQL protseduuri: GetRaceCount(){SELECT COUNT(DISTINCT name) as amount FROM Race}
 
 > Eeldus on, et meil on igal eraldi võistlusel eri pealkiri (ainult ühevõistluse raames peetud eri vanuseklasside võistlustel on sama nimi, mis on ka loogiline).
+
+* **1.5. - Leheosade hilisem laadimine**
+
+> Leheosade hilisem laadimine on loodud samuti "Võistluste" lehel. Kõigepealt laetakse 5 võistlust. Järgnevate võistluste laadimiseks kasutatakse AJAX päringut andmebaasi ning laetakse uued võistlused juurde. Selle jaoks kasutatakse SQL protseduuri: GetRacesWithLimit(stardIndex){SELECT id, name, date FROM Race Group BY name limit startIndex, 5}
+
+* **1.6. - Interaktiivne abiinfo**
+
+> Interaktiivne abiinfo on loodud "Lisa võistlus" ja "Lisa/muuda tulemusi" lehel. Erinevate lahtrite täitmiseks on lahtrite päiste juures küsimärgid, millel hiirt hoides ilmub täpsustav tekst.
+
+* **2.4. - AJAX**
+
+> Tegelikult kasutatakse AJAXit hetkel juba kahes kohas, kuid toome välja neist ühe, mida võiks hinnata, siin. Kui kasutaja soovib lisada tulemusi eelnevalt loodud võistlusele, navigeerib ta lehele "Lisa/muuda tulemusi" ning valib võistluse, millele sobib tulemusi lisada. Järgnevalt toimub päring andmebaasi ning kuvatakse vastava võistluse vanuseklassid järgmises lahtris, millest siis sisestaja valib, millisele vanuseklassile tahab ta tulemusi juurde lisada. Ajax kasutab omakorda SQL protseduuri (tegelikult on need kõik päringud vaadatavad phpMyAdmini kaudu, seega ei hakka siin eraldi välja tooma). Tagastatakse JSON formaadis array.
+
+* **2.5. - Veebilehel sisu esitamine kaardil**
+
+> Veebilehel esitatakse sisu kaardil iga lehekülje jaluses (footeris). Kasutatakse Google Mapi libraryt, kuhu on lisatud vastavad markerid, mis tähistavad Eestis toimuvate võistluste võistluspaiku. Lisatud ka oma "custom" pilt markeritele.
+
+* **2.7. - XML põhiste keelte kooskasutus**
+
+> XML põhiste keelte kooskasutuse funktsionaalsust on võimalik näha "Klubide" leheküljel. Sinna kuvatav info loetakse jQuery abil XML failist sisse ning kuvatakse vastavalt. Info võib olla veel poolik, kuna pole piisavalt infot hetkel, mida sinna kirjutada. Küll aga on funktsionaalsus igati toimiv. XML lugemiseks kasutatakse getClubsData.js faili, mis omakorda loeb sisu klubid.xml failist.
+
