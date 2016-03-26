@@ -23,7 +23,7 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 
 > Andmebaasi andmeid esitatakse mitmel moel, küll aga hinnatav funktsionaalsus, koos JOIN-iga, on loodud võistluste tulemuste kuvamisel. Seda saab vaadata, kui valida "Võistlused" ning vaadata mingisuguse konkreetse võistluse tulemusi. Päring tehakse andmebaasi vastavate gruppide tulemuste jaoks ning iga grupi tulemuste jaoks kasutatakse SQL protseduuri:
 
-> GetGroupResults(group_id) {SELECT * FROM Result INNER JOIN Race ON ( Race.id = Result.raceid AND Race.id = group_id )} 
+> GetGroupResults(race_name){SELECT Race.id as raceid, agegroup, place, firstname, lastname FROM Race INNER JOIN Result ON Race.id = Result.raceid and Race.name = race_name ORDER BY Race.id DESC , agegroup, place}
 
 * **1.3. - Agregeeritud andmete esitamine**
 
@@ -38,6 +38,14 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 * **1.6. - Interaktiivne abiinfo**
 
 > Interaktiivne abiinfo on loodud "Lisa võistlus" ja "Lisa/muuda tulemusi" lehel. Erinevate lahtrite täitmiseks on lahtrite päiste juures küsimärgid, millel hiirt hoides ilmub täpsustav tekst.
+
+* **1.7. - Ajax viited (bookmarks)**
+
+> Ajax viited ehk bookmarks on realiseeritud hashidega (#page_nr= x). Töötab see "Võistluste" lehel. Vastavad funktsioonid leiavad aset "populateData.js". Kui "Laadi juurde" vajutamisel laetakse andmebaasist uued võistlused juurde, siis muutub ka vastav hash URL-i lõpus. Kui nüüd kasutaja bookmarkib selle lehe, ja tuleb järgmine kord bookmark-itud lingiga lehele, laetakse jälle sama arv võistluseid, nagu viimati ekraanil oli.
+
+* **1.9. - CDN & local failide test
+
+> CDN-i kasutatakse jQuery scripti puhul. Kui seda CDN kaudu kätte ei saa, laetakse see meie veebiserverist. See on page_footer.php failis.
 
 * **2.1. - Data Push**
 
