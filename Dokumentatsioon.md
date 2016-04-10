@@ -63,3 +63,23 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 
 > XML põhiste keelte kooskasutuse funktsionaalsust on võimalik näha "Klubide" leheküljel. Sinna kuvatav info loetakse jQuery abil XML failist sisse ning kuvatakse vastavalt. Info võib olla veel poolik, kuna pole piisavalt infot hetkel, mida sinna kirjutada. Küll aga on funktsionaalsus igati toimiv. XML lugemiseks kasutatakse getClubsData.js faili, mis omakorda loeb sisu klubid.xml failist.
 
+* **1.8. - Log-in järel näidatakse soovitud lehte**
+
+> Facebookiga sisse logides, olles ükskõik millisel lehel, suunatakse kasutaja tagasi sellele lehele, kus ta parasjagu oli.
+
+* **2.3. - Autentimine Facebookiga**
+
+> Veebirakenduses on võimalik autentida end Facebooki kaudu. Selleks tuleb minna "Sisene" -> "Sisene Facebooki kaudu". Selle jaoks on kasutatud Facebook PHP SDK-d, mis on kohandatud CodeIgniteri jaoks. Source code: https://github.com/puneetkay/Facebook-PHP-CodeIgniter 
+
+* **2.6. - Võrguühenduseta kasutatav**
+
+> Veebirakendust on võimalik osaliselt kasutada ka võrguühenduseta. Hetkel toimib see "Lisa võistlus" funktsionaalsuse all. Kasutaja sisestab andmed võistluse sisestamiseks. Juhul, kui "Salvestamise" hetkel pole kasutajal interneti ühendus, salvestatakse andmed lokaalsesse andmebaasi. Kui kasutaja tuleb uuesti sellele lehele hiljem, või proovib kohe uuesti, kui näeb, et internet on tagasi, saadetakse samad andmed andmebaasi. Kui kasutaja pärast "salvestamist" lehelt lahkub, kuid internetiühendust polnud, siis järgmine kord "Lisa võistluse" lehele tulles on väljad automaatselt täidetud ning kasutaja peab vaid veenduma et tal on internetiühendus, ja saab salvestada eelmine kord sisestatud andmed.
+
+* **2.8. - Mitmekeelne kasutajaliides**
+
+> Mitmekeelse kasutajaliidese toimimseks on loodud kaks eraldi keelte faili, kus on siis vastavad väärtused olenevalt keelest. Mitmekeelsuse toimimseks kasutatakse CodeIgniter "language" teeki. Lehekülje ülaservas saab valida hetkel inglise ja eesti keele vahel.
+
+* **2.9. - Autentinule sisu**
+
+> Veebirakendusse saab lisada tulemusi ja uusi võistluseid ainult autentinud kasutaja. Autentimiseks kasutatakse Facebooki kontot. 
+
