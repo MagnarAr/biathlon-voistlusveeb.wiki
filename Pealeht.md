@@ -8,9 +8,9 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Eirik Tuvike
   * Rio Schults
 
-### Punkte kokku: 28,6 p
+### Punkte kokku: 64.2 p
 
-### Käesolev etapp - III etapp
+### Käesolev etapp - IV etapp
 
 ### I etapp - 5.5 punkti
 
@@ -26,7 +26,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 3.6. - [Projektiplaan](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/biathlon-voistlusveebi-pp.pdf) - 6p 
   * Hetkel annab WCAG standardi kontroll vigu labelite puudumise kohta, meie projekti puhul kahjuks me ei saa panna asjadele labelit, kuna see muudab lehekülje välimust ja meile ei meeldi see. CSS validaator annab samuti imelikke vigu, aga kuna tegu on bootstrap css-iga ning themeum.com template-ga, siis kahjuks me kõike CSS ei hakka ringi kirjutama. WCAG jaoks ongi vaid "label" vead. Tulemuste lehel on vigu piltide alt-tekstidega, kuid näidispiltidele ei näe vajadust neid hetkel lisada. Samuti on boostrapile omaselt <i> elemente, mida WCAG soovitab ringi muuta <em> elementideks, kuid arvame, et selleks pole põhjust, tänapäeval kasutataksegi <i> elemente neid kasutades (font-awesome ikoonide jaoks). WCAG 2.0 standard on aastast 2008 ning tänapäevaks on veebiarenduse standardid paljude asjade koha pealt muutunud.
 
-### III etapp - hetkel käsil (oodatav tulemus - 37.3 p)
+### III etapp - 35.6 p (-1.7p vähem oodatust)
 
   * Jooksvalt korrektne rakendus - 14.5 p
   * 1.1. - Andmete salvestamine andmebaasi - 1.2 p
@@ -40,3 +40,13 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.4. - AJAX - 3.6 p 
   * 2.5. - Veebilehel sisu esitamine kaardil - 3.6 p
   * 2.7. - XML põhiste keelte kooskasutus - 3.6 p
+  * + 1.5p boonust
+
+### IV etapp - hetkel käsil (oodatav tulemus 27,5 p)
+
+  * Jooksvalt korrektne rakendus - 14.5 p
+  * 1.8. - Log-in järel näidatakse soovitud lehte - 1 p
+  * 2.3. - Autentimine (Facebook/Google...) - 3 p
+  * 2.6. - Võrguühenduseta kasutatav - 3 p
+  * 2.8. - Mitmekeelne kasutajaliides - 3 p
+  * 2.9. - Audentinutele sisu - 3 p
