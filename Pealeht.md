@@ -8,7 +8,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Eirik Tuvike
   * Rio Schults
 
-### Punkte kokku: 64.2 p
+### Punkte kokku: 90.3 p
 
 ### Käesolev etapp - V etapp
 
