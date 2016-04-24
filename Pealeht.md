@@ -10,7 +10,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
 
 ### Punkte kokku: 64.2 p
 
-### Käesolev etapp - IV etapp
+### Käesolev etapp - V etapp
 
 ### I etapp - 5.5 punkti
 
@@ -42,7 +42,7 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.7. - XML põhiste keelte kooskasutus - 3.6 p
   * + 1.5p boonust
 
-### IV etapp - hetkel käsil (oodatav tulemus 27,5 p)
+### IV etapp - 26,1 p (-1.4p vähem oodatust)
 
   * Jooksvalt korrektne rakendus - 14.5 p
   * 1.8. - Log-in järel näidatakse soovitud lehte - 1 p
@@ -50,3 +50,8 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.6. - Võrguühenduseta kasutatav - 3 p
   * 2.8. - Mitmekeelne kasutajaliides - 3 p
   * 2.9. - Audentinutele sisu - 3 p
+
+### V etapp - hetkel käsil (oodatav tulemus 16.9 p)
+
+  * Jooksvalt korrektne rakendus - 14.5 p
+  * 2.2. - Pangalink - 2.4 p
