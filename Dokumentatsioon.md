@@ -83,3 +83,6 @@ Siin lehel kirjeldame Biathlon võistlusveebi funktsionaalsust.
 
 > Veebirakendusse saab lisada tulemusi ja uusi võistluseid ainult autentinud kasutaja. Autentimiseks kasutatakse Facebooki kontot. 
 
+* **2.2. - Pangalink**
+
+> Veebirakenduses saab teha panga makseid. Antud hetkel läbi pangalink.net localhost serveri.
