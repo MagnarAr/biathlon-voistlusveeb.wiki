@@ -56,5 +56,5 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Jooksvalt korrektne rakendus - 14.5 p
   * 2.2. - Pangalink - 2.4 p
 
-### Vi etapp
+### VI etapp
  * 3.3. - [Kasutuslood](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/Kasutuslood.pdf) ja nende [automaattestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Automaattestid)
