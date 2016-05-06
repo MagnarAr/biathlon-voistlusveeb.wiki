@@ -14,4 +14,4 @@ Oma veebirakenduse kasutuslugude automaattestimiseks kasutasime Seleniumit Firef
 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele<br>
 2.2 Pangalingi kasutamine	<br>
 
-automaattestide tulemusi saab vaadata kaustast testimine/automaattestid
+automaattestide käsklusi saab vaadata kaustast testimine/automaattestid
