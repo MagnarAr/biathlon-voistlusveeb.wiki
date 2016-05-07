@@ -58,3 +58,4 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
 
 ### VI etapp
  * 3.3. - [Kasutuslood](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/Kasutuslood.pdf) ja nende [automaattestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Automaattestid)
+ * 3.4. - [Jõudlustestid](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/testimine/automaattestid/jeter_graafik.png)
