@@ -8,9 +8,9 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * Eirik Tuvike
   * Rio Schults
 
-### Punkte kokku: 90.3 p
+### Punkte kokku: 103.7 p
 
-### Käesolev etapp - V etapp
+### Käesolev etapp - VI etapp
 
 ### I etapp - 5.5 punkti
 
@@ -51,13 +51,14 @@ Tere tulemast biathlon-voistlusveeb wiki lehele!
   * 2.8. - Mitmekeelne kasutajaliides - 3 p
   * 2.9. - Audentinutele sisu - 3 p
 
-### V etapp - hetkel käsil (oodatav tulemus 16.9 p)
+### V etapp - 13,4 p (-3.5p vähem oodatus)
 
   * Jooksvalt korrektne rakendus - 14.5 p
   * 2.2. - Pangalink - 2.4 p
 
-### VI etapp
- * 3.2. - [Optimeerimine](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/3.2.-Optimeerimine-(Google-PageSpeed))
- * 3.3. - [Kasutuslood](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/Kasutuslood.pdf) ja nende [automaattestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Automaattestid)
+### VI etapp - oodatav tulemus 32.5 p
+  * Jooksvalt korrektne rakendus - 14.5 p
+  * 3.2. - [Optimeerimine](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/3.2.-Optimeerimine-(Google-PageSpeed)) - 6 p 
+  * 3.3. - [Kasutuslood](https://github.com/MagnarAr/biathlon-voistlusveeb/blob/master/Kasutuslood.pdf) ja nende [automaattestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/Automaattestid) - 6 p
     Automaattestid asuvad kaustas ~/testimine/automaattestid
- * 3.4. - [Jõudlustestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/J%C3%B5udlustestid)
+  * 3.4. - [Jõudlustestid](https://github.com/MagnarAr/biathlon-voistlusveeb/wiki/J%C3%B5udlustestid) - 6 p
